@@ -17,7 +17,7 @@ A production-ready document AI pipeline combining **Render Workflows** for orche
   <a href="https://cloud.llamaindex.ai">
     <img src="https://img.shields.io/badge/LlamaCloud-Document%20AI-ff6b6b?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0wIDE4Yy00LjQxIDAtOC0zLjU5LTgtOHMzLjU5LTggOC04IDggMy41OSA4IDgtMy41OSA4LTggOHoiLz48L3N2Zz4=&logoColor=white" alt="LlamaCloud" />
   </a>
-  <a href="https://discord.gg/gvC7ceS9YS">
+  <a href="https://render.com/discord">
     <img src="https://img.shields.io/badge/Discord-Render%20Developers-5865F2?logo=discord&logoColor=white" alt="Discord" />
   </a>
   <a href="https://discord.com/invite/dGcwcsnxhU">
@@ -164,7 +164,7 @@ All document routes are session-scoped under `/s/{token}/`.
 
 **Render:**
 - [Render Workflows Documentation](https://render.com/docs/workflows)
-- [Render Developers Discord](https://discord.gg/gvC7ceS9YS)
+- [Render Developers Discord](https://render.com/discord)
 
 **LlamaIndex:**
 - [LlamaCloud Documentation](https://docs.cloud.llamaindex.ai)
